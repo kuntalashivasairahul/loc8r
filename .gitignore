@@ -1,0 +1,35 @@
+# Node modules
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+
+# IDE files
+.vscode/
+*.sublime-workspace
+*.sublime-project
+.idea/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Build output
+dist/
+build/
+out/
+
+# Angular specific
+.angular/
+.sass-cache/
+connect.lock/
+coverage/
+libpeerconnection.log
+testem.log
+/typings
+
+# System Files
+.DS_Store
+Thumbs.db
